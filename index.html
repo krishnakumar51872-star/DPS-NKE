@@ -7,6 +7,7 @@
 
 <title>Delhi Public School Narkatiaganj</title>
 <meta name="description" content="Delhi Public School Narkatiaganj - Building Bright Futures Together Since 2011.">
+<link rel="icon" type="image/png" href="dps-logo.png">
 
 <style>
 :root {
@@ -21,9 +22,7 @@
   box-sizing:border-box;
 }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   font-family:Arial,sans-serif;
@@ -31,10 +30,7 @@ body {
   line-height:1.6;
 }
 
-a {
-  text-decoration:none;
-  color:inherit;
-}
+a { text-decoration:none; color:inherit; }
 
 .container {
   width:90%;
@@ -62,15 +58,25 @@ header {
   display:flex;
   align-items:center;
   justify-content:space-between;
-  padding:14px 0;
+  padding:10px 0;
   gap:15px;
 }
 
 .logo {
+  display:flex;
+  align-items:center;
+  gap:10px;
   font-weight:800;
   color:var(--red);
   font-size:19px;
   line-height:1.2;
+}
+
+.logo img {
+  width:65px;
+  height:65px;
+  object-fit:contain;
+  flex-shrink:0;
 }
 
 .logo small {
@@ -88,9 +94,7 @@ nav {
   font-weight:600;
 }
 
-nav a:hover {
-  color:var(--red);
-}
+nav a:hover { color:var(--red); }
 
 .btn {
   display:inline-block;
@@ -103,9 +107,7 @@ nav a:hover {
   cursor:pointer;
 }
 
-.btn:hover {
-  background:#7d1420;
-}
+.btn:hover { background:#7d1420; }
 
 .menu {
   display:none;
@@ -147,13 +149,9 @@ nav a:hover {
   letter-spacing:2px;
 }
 
-.hero .tag {
-  color:#ffd6d6;
-}
+.hero .tag { color:#ffd6d6; }
 
-section {
-  padding:75px 0;
-}
+section { padding:75px 0; }
 
 .section-title {
   text-align:center;
@@ -227,11 +225,7 @@ section {
   color:var(--navy);
 }
 
-.light {
-  background:var(--light);
-}
-
-/* LEADERSHIP PHOTO FIX */
+.light { background:var(--light); }
 
 .leader-card {
   text-align:center;
@@ -256,9 +250,7 @@ section {
   color:var(--navy);
 }
 
-.leader-card p {
-  color:#777;
-}
+.leader-card p { color:#777; }
 
 .gallery {
   display:grid;
@@ -285,9 +277,7 @@ section {
   margin-bottom:10px;
 }
 
-.admission p {
-  margin-bottom:22px;
-}
+.admission p { margin-bottom:22px; }
 
 .form-wrap {
   max-width:760px;
@@ -329,9 +319,7 @@ section {
   resize:vertical;
 }
 
-.full {
-  grid-column:1/-1;
-}
+.full { grid-column:1/-1; }
 
 .form-wrap .btn {
   width:100%;
@@ -373,9 +361,7 @@ section {
   border-radius:9px;
 }
 
-.contact-box p {
-  margin:12px 0;
-}
+.contact-box p { margin:12px 0; }
 
 footer {
   background:#101a2b;
@@ -400,6 +386,13 @@ footer a {
   color:#dce1eb;
 }
 
+.footer-logo {
+  width:85px;
+  height:85px;
+  object-fit:contain;
+  margin-bottom:12px;
+}
+
 .copyright {
   text-align:center;
   border-top:1px solid #ffffff25;
@@ -409,17 +402,14 @@ footer a {
 }
 
 @media(max-width:900px) {
-  nav {
-    gap:10px;
-    font-size:12px;
-  }
+  nav { gap:10px; font-size:12px; }
 }
 
 @media(max-width:800px) {
   nav {
     display:none;
     position:absolute;
-    top:65px;
+    top:85px;
     left:0;
     width:100%;
     background:white;
@@ -428,17 +418,10 @@ footer a {
     box-shadow:0 5px 10px #0002;
   }
 
-  nav.show {
-    display:flex;
-  }
+  nav.show { display:flex; }
 
-  .menu {
-    display:block;
-  }
-
-  .nav>.btn {
-    display:none;
-  }
+  .menu { display:block; }
+  .nav>.btn { display:none; }
 
   .about-grid,
   .leader-grid,
@@ -446,59 +429,35 @@ footer a {
     grid-template-columns:1fr;
   }
 
-  .cards {
-    grid-template-columns:1fr 1fr;
-  }
-
-  .gallery {
-    grid-template-columns:1fr 1fr;
-  }
-
-  .footer-grid {
-    grid-template-columns:1fr;
-  }
+  .cards { grid-template-columns:1fr 1fr; }
+  .gallery { grid-template-columns:1fr 1fr; }
+  .footer-grid { grid-template-columns:1fr; }
 
   .leader-card img {
     height:350px;
     object-fit:contain;
-    object-position:center center;
   }
 }
 
 @media(max-width:500px) {
-  .cards {
-    grid-template-columns:1fr;
-  }
+  .cards { grid-template-columns:1fr; }
+  .hero { min-height:440px; }
 
-  .hero {
-    min-height:440px;
-  }
+  .hero-content { padding:55px 0; }
 
-  .hero-content {
-    padding:55px 0;
-  }
+  .form-grid { grid-template-columns:1fr; }
+  .full { grid-column:auto; }
 
-  .form-grid {
-    grid-template-columns:1fr;
-  }
-
-  .full {
-    grid-column:auto;
-  }
+  .logo { font-size:16px; }
+  .logo img { width:55px; height:55px; }
 
   .leader-card img {
     height:350px;
     object-fit:contain;
-    object-position:center center;
   }
 
-  section {
-    padding:55px 0;
-  }
-
-  .section-title h2 {
-    font-size:27px;
-  }
+  section { padding:55px 0; }
+  .section-title h2 { font-size:27px; }
 }
 </style>
 </head>
@@ -512,12 +471,16 @@ Admissions Open | Session 2026–27 | Play Group to Class X
 <header>
 <div class="container nav">
 
-<a href="#" class="logo">
+<a href="#home" class="logo">
+<img src="dps-logo.png" alt="DPS Narkatiaganj Logo">
+<span>
 DELHI PUBLIC SCHOOL
 <small>NARKATIAGANJ</small>
+</span>
 </a>
 
-<button class="menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+<button class="menu" aria-label="Open navigation menu"
+onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
 
 <nav>
 <a href="#home">Home</a>
@@ -546,15 +509,12 @@ DELHI PUBLIC SCHOOL
 
 <section id="about">
 <div class="container about-grid">
-
 <img class="about-img" src="school-building.jpg" alt="DPS School Building">
 
 <div class="about-text">
 <div class="tag">WELCOME TO DPS</div>
 <h2>About Our School</h2>
-
 <p>Established in 2011, Delhi Public School, Narkatiaganj is committed to providing quality education and nurturing young minds.</p>
-
 <p>Our aim is to create a learning environment where students develop knowledge, confidence, discipline and strong values.</p>
 
 <div class="stats">
@@ -568,7 +528,6 @@ DELHI PUBLIC SCHOOL
 
 <section class="light" id="academics">
 <div class="container">
-
 <div class="section-title">
 <span>Learning for Life</span>
 <h2>Our Academics</h2>
@@ -579,31 +538,26 @@ DELHI PUBLIC SCHOOL
 <h3>Pre-Primary</h3>
 <p>A joyful beginning through activities, creativity and early learning.</p>
 </div>
-
 <div class="card">
 <h3>Primary School</h3>
 <p>Building strong foundations in language, mathematics and understanding.</p>
 </div>
-
 <div class="card">
 <h3>Middle & Secondary</h3>
 <p>Developing knowledge, independent thinking and academic confidence.</p>
 </div>
 </div>
-
 </div>
 </section>
 
 <section id="leadership">
 <div class="container">
-
 <div class="section-title">
 <span>Our Leadership</span>
 <h2>Guiding Our Journey</h2>
 </div>
 
 <div class="leader-grid">
-
 <div class="leader-card">
 <img src="IMG-20260122-WA0015.jpg" alt="Principal Dr. Nutan Srivastava">
 <h3>Dr. Nutan Srivastava</h3>
@@ -615,14 +569,12 @@ DELHI PUBLIC SCHOOL
 <h3>Diwakar Sahay</h3>
 <p>Director</p>
 </div>
-
 </div>
 </div>
 </section>
 
 <section class="light" id="gallery">
 <div class="container">
-
 <div class="section-title">
 <span>Life at DPS</span>
 <h2>School Gallery</h2>
@@ -634,20 +586,16 @@ DELHI PUBLIC SCHOOL
 <img src="campus-garden.jpg" alt="School Garden">
 <img src="school-building.jpg" alt="School Building">
 </div>
-
 </div>
 </section>
 
 <section class="admission" id="admission">
 <div class="container">
-
 <h2>Begin Your Child's Journey With Us</h2>
 <p>Fill in the admission enquiry form. Our school team will get in touch with you.</p>
 
 <div class="form-wrap">
-
 <form id="admissionForm">
-
 <div class="form-grid">
 
 <div class="field">
@@ -700,11 +648,9 @@ DELHI PUBLIC SCHOOL
 <label for="address">Address *</label>
 <textarea id="address" required placeholder="Enter your address"></textarea>
 </div>
-
 </div>
 
 <button type="submit" class="btn">Submit Admission Enquiry</button>
-
 </form>
 
 <div id="admissionResult" class="result">
@@ -713,16 +659,12 @@ DELHI PUBLIC SCHOOL
 <a id="admissionWhatsApp" class="btn" target="_blank" rel="noopener">Send on WhatsApp</a>
 <a id="admissionEmail" class="btn">Send by Email</a>
 </div>
-
 </div>
 </div>
 </section>
 
-<!-- TEACHER RECRUITMENT -->
-
 <section id="careers" class="light">
 <div class="container">
-
 <div class="section-title">
 <span>Careers at DPS</span>
 <h2>Join Our Teaching Team</h2>
@@ -734,9 +676,7 @@ DELHI PUBLIC SCHOOL
 </div>
 
 <div class="form-wrap">
-
 <form id="careerForm">
-
 <div class="form-grid">
 
 <div class="field">
@@ -812,11 +752,9 @@ DELHI PUBLIC SCHOOL
 <label for="teacherMessage">Additional Information</label>
 <textarea id="teacherMessage" placeholder="Tell us about your teaching profile"></textarea>
 </div>
-
 </div>
 
 <button type="submit" class="btn">Submit Teaching Application</button>
-
 </form>
 
 <div id="careerResult" class="result">
@@ -826,21 +764,18 @@ DELHI PUBLIC SCHOOL
 <a id="careerEmail" class="btn">Apply via Email</a>
 <p class="career-note">Please attach your updated CV / Resume manually in WhatsApp or in your email before sending. The website does not upload or store CV files.</p>
 </div>
-
 </div>
 </div>
 </section>
 
 <section id="contact">
 <div class="container">
-
 <div class="section-title">
 <span>Get in Touch</span>
 <h2>Contact Our School</h2>
 </div>
 
 <div class="contact-grid">
-
 <div class="contact-box">
 <h3>Delhi Public School, Narkatiaganj</h3>
 <p><strong>Email:</strong> <a href="mailto:delhipublicschoolnke@gmail.com">delhipublicschoolnke@gmail.com</a></p>
@@ -854,17 +789,16 @@ DELHI PUBLIC SCHOOL
 <p>For admission-related information, please contact our school team.</p>
 <a class="btn" href="#admission">Apply for Admission</a>
 </div>
-
 </div>
 </div>
 </section>
 
 <footer>
 <div class="container">
-
 <div class="footer-grid">
 
 <div>
+<img src="dps-logo.png" alt="DPS Narkatiaganj Logo" class="footer-logo">
 <h3>Delhi Public School Narkatiaganj</h3>
 <p>Building Bright Futures Together Since 2011.</p>
 <p>Play Group to Class X | Session 2026–27</p>
@@ -891,14 +825,11 @@ DELHI PUBLIC SCHOOL
 <div class="copyright">
 © 2026 Delhi Public School, Narkatiaganj. All Rights Reserved.
 </div>
-
 </div>
 </footer>
 
 <script>
-
 document.getElementById("admissionForm").addEventListener("submit",function(e){
-
 e.preventDefault();
 
 const message = [
@@ -925,12 +856,9 @@ encodeURIComponent("Admission Enquiry")+
 
 document.getElementById("admissionResult").style.display="block";
 document.getElementById("admissionResult").scrollIntoView({behavior:"smooth"});
-
 });
 
-
 document.getElementById("careerForm").addEventListener("submit",function(e){
-
 e.preventDefault();
 
 const message = [
@@ -959,10 +887,9 @@ encodeURIComponent("Teaching Application - "+document.getElementById("teacherNam
 
 document.getElementById("careerResult").style.display="block";
 document.getElementById("careerResult").scrollIntoView({behavior:"smooth"});
-
 });
-
 </script>
 
 </body>
 </html>
+
